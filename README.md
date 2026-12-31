@@ -1,8 +1,17 @@
-# JiuBox · 某6 PC 资源与教程导航
+# JiuBox 资源导航｜夸克网盘·百度网盘·资源站·资源下载
 
-> 把好用的资源和笔记装进一个盒子。主站：<https://jiubox1.flyfile.de5.net/>
+> 找资源、百度网盘、夸克网盘、资源站、资源下载，从 JiuBox 开始。把好用的资源和笔记装进一个盒子。主站：<https://jiubox1.flyfile.de5.net/>
 
-本站是 **JiuBox** 的公开导航仓库，整理某6 PC 启动器、Mod、工具、配置选型帖子，以及开源资源推荐和笔记教程。
+本站是 **JiuBox** 的公开资源导航仓库（GitHub Pages）：整理某6 PC 启动器、Mod、工具、配置选型帖子，以及开源资源推荐和笔记教程，提供**夸克网盘**和**百度网盘**双线路资源下载入口。
+
+**GitHub Pages 导航：** <https://jiujianc.github.io/JiuBox-Nav/>
+
+## 快速入口
+
+- [夸克网盘资源下载导航](https://jiujianc.github.io/JiuBox-Nav/quark/) — 夸克网盘「6」总目录，提取码 Cvqj
+- [百度网盘资源下载导航](https://jiujianc.github.io/JiuBox-Nav/baidu/) — 百度网盘备用下载线路，提取码 Cvqj
+- [资源站·资源下载导航](https://jiujianc.github.io/JiuBox-Nav/resources/) — 全部资源分类与最近更新
+- [JiuBox 主站](https://jiubox1.flyfile.de5.net/) — 详细帖子、网盘链接与更新日志
 
 ## 帖子目录
 
@@ -65,13 +74,16 @@
 
 ## 这个仓库是什么
 
-- 每篇帖子在 posts/ 下有静态摘要页，方便搜索引擎和读者找到内容与入口；
-- 摘要页和 README 都指向 JiuBox 主站原帖，完整内容、下载链接以原帖为准；
-- index.html 是 GitHub Pages 首页。
+- 每篇帖子在 `posts/` 下有静态摘要页，方便搜索引擎和读者找到内容与下载入口；
+- 摘要页、落地页和 README 都指向 JiuBox 主站原帖，完整内容、下载链接以原帖为准；
+- `index.html` 是 GitHub Pages 首页，`quark/`、`baidu/`、`resources/` 是三个关键词落地页。
 
 ## 相关链接
 
 - 主站：<https://jiubox1.flyfile.de5.net/>
 - 6 PC 专区：<https://jiubox1.flyfile.de5.net/6pc/>
+- 夸克网盘资源下载：<https://jiujianc.github.io/JiuBox-Nav/quark/>
+- 百度网盘资源下载：<https://jiujianc.github.io/JiuBox-Nav/baidu/>
+- 资源站导航：<https://jiujianc.github.io/JiuBox-Nav/resources/>
 - B站：酒剑春秋
 - 微信：wbaaa_（加好友备注「JiuBox」）
