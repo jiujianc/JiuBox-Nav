@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jiujianc.github.io/JiuBox-Nav/sitemap.xml
