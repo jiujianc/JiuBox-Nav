@@ -9,8 +9,8 @@
 ### 6 PC 专区（14）
 
 - [某6 PC · 整合启动器（LE LAB 启动器 2.3.4）](https://jiubox1.flyfile.de5.net/6pc/launcher/) — 整合启动器 LE LAB 启动器 2.3.4，当前 7 个引擎：LarpCity、VODKA、Victory Suspect Classic、Victory Suspect Native、Vodka Continued Legacy、Vodka Continued Native、Tequila；解压覆盖即可升级。
-- [分支启动器](https://jiubox1.flyfile.de5.net/6pc/branch/) — 分支启动器实时更新：当前 1 个引擎与版本、本次升级、改了什么和夸克网盘下载。
-- [某6 PC · Darner 官方中文启动器（v2026.12）](https://jiubox1.flyfile.de5.net/6pc/darner/) — Darner 官方中文启动器 v2026.12：直接运行启动器darner.exe进入游戏；附更新内容、安装方法与夸克网盘下载。
+- [分支启动器](https://jiubox1.flyfile.de5.net/6pc/branch/) — 分支启动器实时更新：当前 6 个引擎与版本、本次升级、改了什么和夸克网盘下载。
+- [某6 PC · Darner 官方中文启动器（v2026.12.30.01）](https://jiubox1.flyfile.de5.net/6pc/darner/) — Darner 官方中文启动器 v2026.12.30.01：直接运行启动器darner.exe进入游戏；附更新内容、安装方法与夸克网盘下载。
 - [某6 PC · Mod 更新帖（50 个，持续更新）](https://jiubox1.flyfile.de5.net/6pc/mod/) — 某6 PC Mod 更新帖：50 个 Mod 按前置框架分类，锁定版本 + SHA-256，夸克/百度网盘下载。
 - [某6 PC · MiniXS 与插件/工具更新帖](https://jiubox1.flyfile.de5.net/6pc/others/) — 某6 PC MiniXS 与插件/工具更新帖：MiniXS、VISE、ViceHook、Kerosene、VIper Manager 的版本、校验与安装顺序，夸克/百度网盘下载。
 - [某6 PC · 通用教程（从解压到进游戏）](https://jiubox1.flyfile.de5.net/6pc/guide/) — 不挑启动器版本的通用操作步骤：解压本体、放主程序、装启动器、只改这几项设置、首次编译着色器、热键和常见问题。
