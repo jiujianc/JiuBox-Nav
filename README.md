@@ -19,7 +19,7 @@
 
 - [某6 PC · 整合启动器（LE LAB 启动器 2.3.4）](https://jiubox1.flyfile.de5.net/6pc/launcher/) — 整合启动器 LE LAB 启动器 2.3.4，当前 7 个引擎：LarpCity、VODKA、Victory Suspect Classic、Victory Suspect Native、Vodka Continued Legacy、Vodka Continued Native、Tequila；解压覆盖即可升级。
 - [分支启动器](https://jiubox1.flyfile.de5.net/6pc/branch/) — 分支启动器实时更新：当前 6 个引擎与版本、本次升级、改了什么和夸克网盘下载。
-- [某6 PC · Darner 官方中文启动器（v2026.12.30.01）](https://jiubox1.flyfile.de5.net/6pc/darner/) — Darner 官方中文启动器 v2026.12.30.01：直接运行启动器darner.exe进入游戏；附更新内容、安装方法与夸克网盘下载。
+- [某6 PC · Darner 官方中文启动器（v2026.12）](https://jiubox1.flyfile.de5.net/6pc/darner/) — Darner 官方中文启动器 v2026.12：直接运行启动器darner.exe进入游戏；附更新内容、安装方法与夸克网盘下载。
 - [某6 PC · Mod 更新帖（50 个，持续更新）](https://jiubox1.flyfile.de5.net/6pc/mod/) — 某6 PC Mod 更新帖：50 个 Mod 按前置框架分类，锁定版本 + SHA-256，夸克/百度网盘下载。
 - [某6 PC · MiniXS 与插件/工具更新帖](https://jiubox1.flyfile.de5.net/6pc/others/) — 某6 PC MiniXS 与插件/工具更新帖：MiniXS、VISE、ViceHook、Kerosene、VIper Manager 的版本、校验与安装顺序，夸克/百度网盘下载。
 - [某6 PC · 通用教程（从解压到进游戏）](https://jiubox1.flyfile.de5.net/6pc/guide/) — 不挑启动器版本的通用操作步骤：解压本体、放主程序、装启动器、只改这几项设置、首次编译着色器、热键和常见问题。
@@ -32,7 +32,7 @@
 - [配置怎么挑｜CPU 和内存通用自查帖：12400F / 5600 够不够？16G 还是 32G？](https://jiubox1.flyfile.de5.net/6pc/config-cpu-ram/) — 结论：CPU 6 核 12 线程起步；内存 16GB 双通道起步，但要给足虚拟内存；32GB 不是万能，页面文件太小照样报“系统内存不足”。
 - [配置怎么挑｜一张表对号入座：九个引擎速查（收藏向）](https://jiubox1.flyfile.de5.net/6pc/config-table/) — 按显卡对号入座：九大引擎优先选谁、备选谁、参考帧数，一张表看完。
 
-### 资源推荐（24）
+### 资源推荐（26）
 
 - [沉浸式翻译：外文网页别硬翻，原文译文并排看](https://jiubox1.flyfile.de5.net/resources/immersive-translate/) — 浏览器扩展里口碑很好的翻译工具：网页双语对照、PDF 翻译、视频字幕翻译，支持自由切换翻译源，免费版日常够用。
 - [弹弹play：本地视频太安静？把弹幕库叫回来](https://jiubox1.flyfile.de5.net/resources/dandanplay-danmaku/) — 把下载好的番剧、电影拖进弹弹play，自动匹配弹幕库，支持弹幕过滤、屏蔽和同步调整，Windows / macOS / Android 都能用。
@@ -55,6 +55,8 @@
 - [Pot：划词翻译、OCR、朗读，桌面小工具一个顶仨](https://jiubox1.flyfile.de5.net/resources/pot-translate-ocr/) — 选中文字按快捷键就能翻译，截图就能 OCR 取字，支持 DeepL、OpenAI、本地大模型等多种翻译源，开源免费。
 - [PowerToys：Windows 缺的十几种小功能，微软自己补齐了](https://jiubox1.flyfile.de5.net/resources/powertoys-toolkit/) — 一个安装包补齐 Windows 缺失的十几种小功能：分屏布局、批量改名、快捷启动、OCR 取字、剪贴板粘贴，全部免费开源。
 - [ShareX：截完图还得开一堆软件？它顺手全包了](https://jiubox1.flyfile.de5.net/resources/sharex-screenshot/) — 比系统截图强十倍的 Windows 开源工具：滚动截图、区域录屏、GIF、OCR 取字、自定义快捷键，还能关掉自动上传。
+- [smooth：给 Windows 11 换一套会变形的玻璃任务栏](https://jiubox1.flyfile.de5.net/resources/smooth/) — 一个 Rust 写的原生桌面外壳：悬浮玻璃岛屿任务栏、会变成主页面板的胶囊，顺手把开始菜单、Alt+Tab 和剪贴板也接管了。
+- [SnowAir：5MB 单文件，截图、OCR、翻译、剪贴板全包](https://jiubox1.flyfile.de5.net/resources/snowair/) — 单文件免安装的 Windows 效率小工具，F1 截图、F3 白板、Alt+C 翻译、Alt+V 剪切板，还能图片编辑、长截图和离线 OCR。
 - [yazi：鼠标点来点去太慢？终端里用键盘翻文件](https://jiubox1.flyfile.de5.net/resources/yazi/) — 基于异步 I/O 的终端文件管理器，支持图片预览、多标签、Vim 风格操作和 Lua 插件，启动快、目录切换跟手。
 - [yt-dlp：网页不给你下载按钮？命令行自己拿](https://jiubox1.flyfile.de5.net/resources/yt-dlp-video-download/) — youtube-dl 的活跃分支，支持上千个视频站点：常用参数、画质选择、只下音频、登录态 Cookie 和字幕下载一次讲清。
 - [yutto：B 站视频想批量存？终端里敲一行就行](https://jiubox1.flyfile.de5.net/resources/yutto/) — 用 Python 写的 B 站视频下载 CLI，支持投稿视频、番剧、课程和系列批量下载，配合 FFmpeg 合并音视频，还能生成 ASS 弹幕。
