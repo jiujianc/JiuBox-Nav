@@ -24,15 +24,15 @@
 - [某6 PC · MiniXS 与插件/工具更新帖](https://jiubox1.flyfile.de5.net/6pc/others/) — 某6 PC MiniXS 与插件/工具更新帖：MiniXS、VISE、ViceHook、Kerosene、VIper Manager 的版本、校验与安装顺序，夸克/百度网盘下载。
 - [某6 PC · 通用教程（从解压到进游戏）](https://jiubox1.flyfile.de5.net/6pc/guide/) — 不挑启动器版本的通用操作步骤：解压本体、放主程序、装启动器、只改这几项设置、首次编译着色器、热键和常见问题。
 - [某6 PC · 原理与选型](https://jiubox1.flyfile.de5.net/6pc/principle/) — 它是什么、由什么组成、为什么首次要编译着色器、各引擎分支怎么选，以及常见误解和术语表。
-- [配置怎么挑｜8GB 显存显卡怎么选引擎：RTX 4060 / 3060 / 3070 / RX 6600 / 6650 XT 通用选型帖](https://jiubox1.flyfile.de5.net/6pc/config-8gb/) — 结论：8GB 卡能玩，但别按 60 原生帧预期。
-- [配置怎么挑｜12GB 显存才是甜点：RTX 4070 / 4070S / 3060 12G / RX 6700XT / 6750XT 怎么选](https://jiubox1.flyfile.de5.net/6pc/config-12gb/) — 结论：12GB 是能开光追、又不至于天天爆显存的档。
-- [配置怎么挑｜16GB 以上显存怎么选：RTX 4070TiS / 5070Ti / 5080 / RX 7800XT / 7900XTX / 9070XT](https://jiubox1.flyfile.de5.net/6pc/config-16gb/) — 结论：16GB 起才是追画质的档，参考帧率 30–40+。
-- [配置怎么挑｜A 卡专帖：RX 6000 / 7000 / 9000 九个引擎里哪几个能打](https://jiubox1.flyfile.de5.net/6pc/config-amd/) — 一句话：A 卡没有唯一解——RX 6000 先试 vodka-rdna / VODKA 0.9.2，RX 7000 在 Bogdy 3.2 与 VODKA 系之间选，RX 9000 先试 Bogdy 3.2 Deluxe / vodka-rdna。
-- [配置怎么挑｜N 卡专帖：VODKA、Vodka Continued、Tequila、LMB、Suspect 怎么分工](https://jiubox1.flyfile.de5.net/6pc/config-nvidia/) — 一句话：8G 求稳 Vodka Continued；12G 追画质 LMB 或 Tequila；图省事 Suspect；VODKA 0.9.2 留着回退。
-- [配置怎么挑｜CPU 和内存通用自查帖：12400F / 5600 够不够？16G 还是 32G？](https://jiubox1.flyfile.de5.net/6pc/config-cpu-ram/) — 结论：CPU 6 核 12 线程起步；内存 16GB 双通道起步，但要给足虚拟内存；32GB 不是万能，页面文件太小照样报“系统内存不足”。
-- [配置怎么挑｜一张表对号入座：九个引擎速查（收藏向）](https://jiubox1.flyfile.de5.net/6pc/config-table/) — 按显卡对号入座：九大引擎优先选谁、备选谁、参考帧数，一张表看完。
+- [配置怎么挑｜8GB 显存显卡怎么选引擎：RTX 4060 / 3060 / 3070 / RX 6600 / 6650 XT 通用选型帖](https://jiubox1.flyfile.de5.net/6pc/config-8gb/) — 结论：8GB 卡能玩，但别按 60 原生帧预期；必须 1080p + 中低画质 + 超分 + 2x 帧生成。
+- [配置怎么挑｜12GB 显存怎么选：RTX 4070 / 4070S / 5070 / 3060 12G / RX 6700XT / 6750XT / 7700XT](https://jiubox1.flyfile.de5.net/6pc/config-12gb/) — 结论：12GB 仍是甜点档，优先 Suspect 3.3.0、Tequila 1.1.0、LMB 0.9.1，参考帧 29–34。
+- [配置怎么挑｜16GB 以上显存怎么选：RTX 4070TiS / 4080 / 5070Ti / 5080 / RX 7800XT / 7900XTX / 9070XT](https://jiubox1.flyfile.de5.net/6pc/config-16gb/) — 结论：16GB 起适合高纹理和光追；N 卡平均帧看 Tequila/LMB，低崩看 Darner/Suspect，求稳选 Vodka Continued。
+- [配置怎么挑｜A 卡专帖：RX 6000 / 7000 / 9000 最新怎么选（2027-01-01 版）](https://jiubox1.flyfile.de5.net/6pc/config-amd/) — 结论：A 卡 Windows 优先 Bogdy V3.5/V3.4.1 或 VC 1.1.5 Legacy；Linux 看 PengVIn 0.3.3。
+- [配置怎么挑｜N 卡专帖：Vodka Continued / Tequila / Suspect / LMB / Darner / Bogdy NVIDIA 最新分工（2027-01-01）](https://jiubox1.flyfile.de5.net/6pc/config-nvidia/) — 结论：8GB 求稳 VC 1.1.5 Legacy；12GB 看 Suspect 3.3.0/Tequila 1.1.0/LMB 0.9.1；16GB+ 平均帧看 Tequila/LMB。
+- [配置怎么挑｜CPU 和内存通用自查帖：12400F / 5600 / 13600KF 够不够？16G 还是 32G？（2027-01-01 更新）](https://jiubox1.flyfile.de5.net/6pc/config-cpu-ram/) — 结论：CPU 6 核 12 线程起步；内存 16GB 双通道起步，32GB 更稳；注意虚拟内存和 LMB 65GB 磁盘空间。
+- [配置怎么挑｜一张表对号入座：某6 PC引擎速查（2027-01-01 更新）](https://jiubox1.flyfile.de5.net/6pc/config-table/) — 2027-01-01 版一张表：按显卡/显存/CPU 对号入座，速查当前引擎与设置要点。
 
-### 资源推荐（26）
+### 资源推荐（32）
 
 - [沉浸式翻译：外文网页别硬翻，原文译文并排看](https://jiubox1.flyfile.de5.net/resources/immersive-translate/) — 浏览器扩展里口碑很好的翻译工具：网页双语对照、PDF 翻译、视频字幕翻译，支持自由切换翻译源，免费版日常够用。
 - [弹弹play：本地视频太安静？把弹幕库叫回来](https://jiubox1.flyfile.de5.net/resources/dandanplay-danmaku/) — 把下载好的番剧、电影拖进弹弹play，自动匹配弹幕库，支持弹幕过滤、屏蔽和同步调整，Windows / macOS / Android 都能用。
@@ -49,12 +49,18 @@
 - [Excalidraw：画架构图手别抖，歪歪扭扭才像手绘](https://jiubox1.flyfile.de5.net/resources/excalidraw-whiteboard/) — 开源在线白板，手绘线条风格，支持流程图、架构图、Mermaid 导入、多人协作，可导出 PNG/SVG，也能自己部署。
 - [Filee：按住 Ctrl 拖一下，270 种格式本地转换](https://jiubox1.flyfile.de5.net/resources/filee/) — 免费开源的离线文件转换器，拖入光标旁的格式圆环就能转换图片、PDF、Office、音视频、电子书和压缩包，不用上传云端，也不用装 Office。
 - [HMCL：Minecraft 版本切来切去？这个启动器省心](https://jiubox1.flyfile.de5.net/resources/hmcl-minecraft/) — 我的世界玩家熟悉的 Hello Minecraft! Launcher：多版本管理、自动装 Forge / Fabric / NeoForge、整合包导入、下载源加速。
+- [Horizon：每天几千条资讯，它替你读完只留十几条](https://jiubox1.flyfile.de5.net/resources/horizon/) — 把 RSS、Hacker News、Reddit、Telegram、GitHub Trending 接进一个自己部署的 AI 新闻雷达：按兴趣打 0–10 分、去重分流，每天生成一份中英文简报，还能推到飞书和微信。
+- [lively：桌面壁纸看腻了？把视频、网页直接铺成动态壁纸](https://jiubox1.flyfile.de5.net/resources/lively/) — Lively Wallpaper 是 Windows 上免费开源的动态壁纸和屏保工具：本地视频、GIF、网页、小游戏都能设成壁纸，全屏应用自动暂停，多显示器各放各的。
 - [LocalSend：手机电脑传文件，非得上微信？同一局域网就行](https://jiubox1.flyfile.de5.net/resources/localsend-transfer/) — 手机、电脑连同一个 Wi-Fi 就能互传文件的开源工具，不需要账号、不上传云端，Windows / macOS / Linux / Android / iOS 全支持。
 - [Mihon：Android 看漫画，本地和扩展源都能管](https://jiubox1.flyfile.de5.net/resources/mihon-manga/) — Tachiyomi 的官方继任者，开源无广告，支持本地漫画、在线阅读器扩展、追更和备份，Android 看漫画的首选。
+- [Mister Download Manager：IDM 的免费开源平替](https://jiubox1.flyfile.de5.net/resources/misterdownloadmanager/) — 用 Rust 从零写的下载管理器：多线程分段、断点续传、浏览器接管、视频和磁力下载，Windows、macOS、Linux、Android 都有，没广告也没账号。
 - [Ollama：想在本机跑大模型？一条命令把它叫起来](https://jiubox1.flyfile.de5.net/resources/ollama-local-llm/) — 一行命令下载并运行开源大模型的本地工具：安装、常用模型推荐、显存怎么估、如何配合 Open WebUI 使用。
 - [Pot：划词翻译、OCR、朗读，桌面小工具一个顶仨](https://jiubox1.flyfile.de5.net/resources/pot-translate-ocr/) — 选中文字按快捷键就能翻译，截图就能 OCR 取字，支持 DeepL、OpenAI、本地大模型等多种翻译源，开源免费。
 - [PowerToys：Windows 缺的十几种小功能，微软自己补齐了](https://jiubox1.flyfile.de5.net/resources/powertoys-toolkit/) — 一个安装包补齐 Windows 缺失的十几种小功能：分屏布局、批量改名、快捷启动、OCR 取字、剪贴板粘贴，全部免费开源。
+- [ppt-master：把文档丢给 AI，直接吐出能改的原生 PPT](https://jiubox1.flyfile.de5.net/resources/ppt-master/) — 一个在 AI Agent 里跑的开源 PPT 工作流：PDF、DOCX、Markdown 或一句主题，直接生成可编辑的 .pptx——原生形状、图表、表格、动画和旁白都在，还能套你自己的模板。
+- [pyVideoTrans：外语视频听不懂？翻译、字幕、AI 配音一条龙](https://jiubox1.flyfile.de5.net/resources/pyvideotrans/) — 开源免费的视频翻译工具：语音识别 → 字幕翻译 → AI 配音 → 视频合成一条龙，本地模型和在线 API 都能混搭，还有批量字幕、声音克隆、CLI 和 WebUI。
 - [ShareX：截完图还得开一堆软件？它顺手全包了](https://jiubox1.flyfile.de5.net/resources/sharex-screenshot/) — 比系统截图强十倍的 Windows 开源工具：滚动截图、区域录屏、GIF、OCR 取字、自定义快捷键，还能关掉自动上传。
+- [Skydive：ChatGPT 开始替你点鼠标，先看这份中文上手教程](https://jiubox1.flyfile.de5.net/resources/skydive/) — OpenAI 的 Skydive 让 ChatGPT 实时看屏幕、听你说话并替你点击输入。这份中文教程合集从开通设置讲到权限隐私、额度避坑和 20 个可复制场景，零基础也能照着做。
 - [smooth：给 Windows 11 换一套会变形的玻璃任务栏](https://jiubox1.flyfile.de5.net/resources/smooth/) — 一个 Rust 写的原生桌面外壳：悬浮玻璃岛屿任务栏、会变成主页面板的胶囊，顺手把开始菜单、Alt+Tab 和剪贴板也接管了。
 - [SnowAir：5MB 单文件，截图、OCR、翻译、剪贴板全包](https://jiubox1.flyfile.de5.net/resources/snowair/) — 单文件免安装的 Windows 效率小工具，F1 截图、F3 白板、Alt+C 翻译、Alt+V 剪切板，还能图片编辑、长截图和离线 OCR。
 - [yazi：鼠标点来点去太慢？终端里用键盘翻文件](https://jiubox1.flyfile.de5.net/resources/yazi/) — 基于异步 I/O 的终端文件管理器，支持图片预览、多标签、Vim 风格操作和 Lua 插件，启动快、目录切换跟手。
