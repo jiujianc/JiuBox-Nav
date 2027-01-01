@@ -32,7 +32,7 @@
 - [配置怎么挑｜CPU 和内存通用自查帖：12400F / 5600 / 13600KF 够不够？16G 还是 32G？（2027-01-01 更新）](https://jiubox1.flyfile.de5.net/6pc/config-cpu-ram/) — 结论：CPU 6 核 12 线程起步；内存 16GB 双通道起步，32GB 更稳；注意虚拟内存和 LMB 65GB 磁盘空间。
 - [配置怎么挑｜一张表对号入座：某6 PC引擎速查（2027-01-01 更新）](https://jiubox1.flyfile.de5.net/6pc/config-table/) — 2027-01-01 版一张表：按显卡/显存/CPU 对号入座，速查当前引擎与设置要点。
 
-### 资源推荐（32）
+### 资源推荐（31）
 
 - [沉浸式翻译：外文网页别硬翻，原文译文并排看](https://jiubox1.flyfile.de5.net/resources/immersive-translate/) — 浏览器扩展里口碑很好的翻译工具：网页双语对照、PDF 翻译、视频字幕翻译，支持自由切换翻译源，免费版日常够用。
 - [弹弹play：本地视频太安静？把弹幕库叫回来](https://jiubox1.flyfile.de5.net/resources/dandanplay-danmaku/) — 把下载好的番剧、电影拖进弹弹play，自动匹配弹幕库，支持弹幕过滤、屏蔽和同步调整，Windows / macOS / Android 都能用。
@@ -60,14 +60,13 @@
 - [ppt-master：把文档丢给 AI，直接吐出能改的原生 PPT](https://jiubox1.flyfile.de5.net/resources/ppt-master/) — 一个在 AI Agent 里跑的开源 PPT 工作流：PDF、DOCX、Markdown 或一句主题，直接生成可编辑的 .pptx——原生形状、图表、表格、动画和旁白都在，还能套你自己的模板。
 - [pyVideoTrans：外语视频听不懂？翻译、字幕、AI 配音一条龙](https://jiubox1.flyfile.de5.net/resources/pyvideotrans/) — 开源免费的视频翻译工具：语音识别 → 字幕翻译 → AI 配音 → 视频合成一条龙，本地模型和在线 API 都能混搭，还有批量字幕、声音克隆、CLI 和 WebUI。
 - [ShareX：截完图还得开一堆软件？它顺手全包了](https://jiubox1.flyfile.de5.net/resources/sharex-screenshot/) — 比系统截图强十倍的 Windows 开源工具：滚动截图、区域录屏、GIF、OCR 取字、自定义快捷键，还能关掉自动上传。
-- [Skydive：ChatGPT 开始替你点鼠标，先看这份中文上手教程](https://jiubox1.flyfile.de5.net/resources/skydive/) — OpenAI 的 Skydive 让 ChatGPT 实时看屏幕、听你说话并替你点击输入。这份中文教程合集从开通设置讲到权限隐私、额度避坑和 20 个可复制场景，零基础也能照着做。
 - [smooth：给 Windows 11 换一套会变形的玻璃任务栏](https://jiubox1.flyfile.de5.net/resources/smooth/) — 一个 Rust 写的原生桌面外壳：悬浮玻璃岛屿任务栏、会变成主页面板的胶囊，顺手把开始菜单、Alt+Tab 和剪贴板也接管了。
 - [SnowAir：5MB 单文件，截图、OCR、翻译、剪贴板全包](https://jiubox1.flyfile.de5.net/resources/snowair/) — 单文件免安装的 Windows 效率小工具，F1 截图、F3 白板、Alt+C 翻译、Alt+V 剪切板，还能图片编辑、长截图和离线 OCR。
 - [yazi：鼠标点来点去太慢？终端里用键盘翻文件](https://jiubox1.flyfile.de5.net/resources/yazi/) — 基于异步 I/O 的终端文件管理器，支持图片预览、多标签、Vim 风格操作和 Lua 插件，启动快、目录切换跟手。
 - [yt-dlp：网页不给你下载按钮？命令行自己拿](https://jiubox1.flyfile.de5.net/resources/yt-dlp-video-download/) — youtube-dl 的活跃分支，支持上千个视频站点：常用参数、画质选择、只下音频、登录态 Cookie 和字幕下载一次讲清。
 - [yutto：B 站视频想批量存？终端里敲一行就行](https://jiubox1.flyfile.de5.net/resources/yutto/) — 用 Python 写的 B 站视频下载 CLI，支持投稿视频、番剧、课程和系列批量下载，配合 FFmpeg 合并音视频，还能生成 ASS 弹幕。
 
-### 笔记教程（10）
+### 笔记教程（11）
 
 - [本地 AI 环境怎么搭：Ollama + Open WebUI 入门](https://jiubox1.flyfile.de5.net/notes/local-ai-stack/) — 从零搭一套本地大模型环境：装 Ollama、选模型、用 Docker 跑 Open WebUI 网页界面，手机和局域网设备也能一起用。
 - [个人电脑安全清单：密码、两步验证和 3-2-1 备份](https://jiubox1.flyfile.de5.net/notes/pc-security-checklist/) — 不花一分钱也能把账号和资料护住：密码管理器、两步验证、系统更新、备份原则和钓鱼识别，照着做一遍就行。
@@ -79,6 +78,7 @@
 - [用 AI 写代码的正确姿势：先计划、小步改、勤审查](https://jiubox1.flyfile.de5.net/notes/ai-coding-workflow/) — AI 编程助手不是许愿池：把需求讲清楚、先出方案再动手、一次只改一小块、每个 diff 都自己审查，效率才真的提升。
 - [Agent 和 MCP 是什么：从工具调用到自动化](https://jiubox1.flyfile.de5.net/notes/agent-and-mcp/) — 用大白话讲清 AI Agent 的工作循环、工具调用和 MCP 协议，以及怎么安全地让 Agent 帮你干活。
 - [Git 日常救命指南：提交、回退和冲突处理](https://jiubox1.flyfile.de5.net/notes/git-survival-guide/) — 不背命令也能用好 Git：日常提交流程、分支管理、误提交怎么救、冲突怎么解，以及永远别碰的危险操作。
+- [Skydive：ChatGPT 开始替你点鼠标，先看这份中文上手教程](https://jiubox1.flyfile.de5.net/notes/skydive/) — OpenAI 的 Skydive 让 ChatGPT 实时看屏幕、听你说话并替你点击输入。这份中文教程合集从开通设置讲到权限隐私、额度避坑和 20 个可复制场景，零基础也能照着做。
 
 ## 这个仓库是什么
 
