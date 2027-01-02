@@ -17,7 +17,7 @@
 
 ### 6 PC 专区（14）
 
-- [某6 PC · 整合启动器（LE LAB 启动器 2.3.6）](https://jiubox1.flyfile.de5.net/6pc/launcher/) — 整合启动器 LE LAB 启动器 2.3.6，当前 1 个引擎：LarpCity；解压覆盖即可升级。
+- [某6 PC · 整合启动器（LE LAB 启动器 2.3.7）](https://jiubox1.flyfile.de5.net/6pc/launcher/) — 整合启动器 LE LAB 启动器 2.3.7，当前 8 个引擎：LarpCity、VODKA、Victory Suspect Classic、Victory Suspect Native、Vodka Continued Legacy、Vodka Continued Native、Tequila、CNF v2；解压覆盖即可升级。
 - [分支启动器](https://jiubox1.flyfile.de5.net/6pc/branch/) — 分支启动器实时更新：当前 6 个引擎与版本、本次升级、改了什么和夸克网盘下载。
 - [某6 PC · Darner 官方中文启动器（v2027.01）](https://jiubox1.flyfile.de5.net/6pc/darner/) — Darner 官方中文启动器 v2027.01：直接运行启动器darner.exe进入游戏；附更新内容、安装方法与夸克网盘下载。
 - [某6 PC · Mod 更新帖（50 个，持续更新）](https://jiubox1.flyfile.de5.net/6pc/mod/) — 某6 PC Mod 更新帖：50 个 Mod 按前置框架分类，锁定版本 + SHA-256，夸克/百度网盘下载。
